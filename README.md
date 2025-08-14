@@ -1,85 +1,150 @@
-## **Cloud Learning Roadmap**
-
-### **Phase 1 – Container Foundations**
-
-**Goal:** Understand how to package and run applications in isolated environments.
-
-1. **Docker Basics**
-
-   * What is a container vs. VM
-   * Docker CLI (`docker build`, `docker run`, `docker ps`, `docker logs`)
-   * Writing a `Dockerfile` (base images, COPY, RUN, CMD, ENV)
-   * Volumes & mounts (persisting data)
-   * Multi-stage builds (smaller images)
-2. **Docker Compose**
-
-   * Multi-container apps
-   * Service dependencies
-   * Networking between containers
-   * Environment variables in `docker-compose.yml`
+Got it — let’s make this **Weekend-Only Cloud Learning Roadmap** so you can steadily progress without burnout.
+We’ll assume **\~4–6 hours each weekend** and pace things over \~8 months.
 
 ---
 
-### **Phase 2 – Container Orchestration**
+## **Weekend Cloud Learning Plan (Docker → Kubernetes → Cloud)**
 
-**Goal:** Deploy and scale containers in production.
+### **Month 1 – Docker Basics**
 
-1. **Kubernetes (K8s)**
+**Goal:** Understand containers and Docker CLI.
 
-   * Core concepts: Pods, Deployments, Services, ConfigMaps, Secrets
-   * `kubectl` CLI basics
-   * Local dev with **Minikube** or **kind**
-   * Deploying your first app to K8s
-   * Scaling and rolling updates
-2. **Helm**
+**Weekend 1:**
 
-   * Using charts to package Kubernetes apps
-   * Values overrides for different environments
+~_ Learn container vs VM concepts.~
+~_ Install Docker.~
+~_ Run `hello-world` container.~
+~_ Explore `docker run`, `docker ps`, `docker stop`, `docker rm`.~
 
----
+**Weekend 2:**
 
-### **Phase 3 – Cloud Platforms**
+~_ Write a basic `Dockerfile`.~
+~_ Containerize a Python/Flask app.~
 
-**Goal:** Run containers in managed Cloud environments.
+~**Weekend 3:**~
 
-1. AWS ECS / EKS (Amazon Elastic Container/EKS)
-2. GCP GKE (Google Kubernetes Engine)
-3. Azure AKS (Azure Kubernetes Service)
-4. Cloud Run / App Runner for serverless container deployment
+~_ Use Docker volumes for persistence.~
+~_ Expose ports and test APIs locally.~
 
----
+~**Weekend 4 (Project):**~
 
-### **Phase 4 – DevOps Tooling**
-
-**Goal:** Automate builds, tests, and deployments.
-
-1. **CI/CD Pipelines**
-
-   * GitHub Actions, GitLab CI, Jenkins
-   * Building & pushing Docker images automatically
-   * Deploying to K8s from CI/CD
-2. **Infrastructure as Code (IaC)**
-
-   * Terraform (provision cloud infra)
-   * Ansible (configuration management)
+~\* **Project:** Flask API + SQLite in Docker.~
 
 ---
 
-### **Phase 5 – Observability & Operations**
+### **Month 2 – Docker Compose**
 
-**Goal:** Monitor and troubleshoot Cloud apps.
+**Goal:** Manage multi-container apps.
 
-1. **Logging**: ELK Stack (Elasticsearch, Logstash, Kibana)
-2. **Metrics**: Prometheus + Grafana
-3. **Tracing**: OpenTelemetry, Jaeger
+~**Weekend 5:**~
+
+~_ Learn `docker-compose.yml` structure.~
+~_ Link Flask API with PostgreSQL container.~
+
+~**Weekend 6:**~
+
+~_ Add environment variables & volumes.~
+~_ Start/stop multiple services with Compose.~
+
+**Weekend 7 (Project):**
+
+- **Project:** Fullstack app (React + Flask + PostgreSQL) in Compose.
+
+**Weekend 8:**
+
+- Learn about multi-stage builds for smaller images.
 
 ---
 
-### **Suggested Learning Flow**
+### **Month 3–4 – Kubernetes (K8s)**
 
-```
-Docker  →  Docker Compose  →  Kubernetes  →  Helm  →  Cloud Provider (AWS/GCP/Azure)
-   →  CI/CD  →  Terraform  →  Monitoring & Logging
-```
+**Goal:** Orchestrate containers in a cluster.
 
+**Weekend 9:**
 
+- Install Minikube or kind.
+- Learn `kubectl` basics (Pods, Deployments, Services).
+
+**Weekend 10:**
+
+- Deploy your Flask API to K8s.
+
+**Weekend 11:**
+
+- Use ConfigMaps & Secrets for environment variables.
+
+**Weekend 12 (Project):**
+
+- **Project:** Flask API + PostgreSQL in Kubernetes with persistent volumes.
+
+**Weekend 13–14:**
+
+- Scaling deployments.
+- Rolling updates & rollbacks.
+
+---
+
+### **Month 5 – Helm**
+
+**Goal:** Package and reuse Kubernetes configurations.
+
+**Weekend 15:**
+
+- Learn Helm basics.
+- Install Prometheus via Helm.
+
+**Weekend 16 (Project):**
+
+- **Project:** Package your Flask API + PostgreSQL into a Helm chart.
+
+---
+
+### **Month 6 – Cloud Platforms**
+
+**Goal:** Run workloads on managed cloud services.
+
+**Weekend 17:**
+
+- Learn AWS EKS basics.
+- Deploy Helm chart to AWS EKS.
+
+**Weekend 18 (Project):**
+
+- **Project:** Host static site on AWS S3 + CloudFront.
+
+---
+
+### **Month 7 – DevOps Tooling**
+
+**Goal:** Automate deployments.
+
+**Weekend 19:**
+
+- Learn GitHub Actions basics.
+- Build & push Docker images via CI/CD.
+
+**Weekend 20 (Project):**
+
+- **Project:** CI/CD pipeline to deploy Flask API to Kubernetes automatically.
+
+---
+
+### **Month 8 – Observability**
+
+**Goal:** Monitor and log cloud apps.
+
+**Weekend 21:**
+
+- Install Prometheus + Grafana in Kubernetes.
+
+**Weekend 22 (Project):**
+
+- **Project:** Centralized logging with ELK Stack for all services.
+
+---
+
+📌 **By the end of 8 months (just weekends)** you’ll have:
+
+- **10+ working projects**
+- Experience with Docker, Compose, Kubernetes, Helm, AWS EKS, Terraform, CI/CD, Prometheus, ELK
+- A **cloud-native portfolio** ready for real-world deployment
